@@ -1,0 +1,8 @@
+DATA SETS CONFIANZA PNP
+https://datosabiertos.gob.pe/dataset/victimizaci%C3%B3n-percepci%C3%B3n-de-inseguridad-y-confianza-en-la-pnp/resource/fb906439-e38a-4460#{}
+
+DATA SETS DELITOS
+https://www.datosabiertos.gob.pe/dataset/mpfn-delitos
+
+DATA SETS UBIGEO
+https://www.datosabiertos.gob.pe/dataset/codigos-equivalentes-de-ubigeo-del-peru
